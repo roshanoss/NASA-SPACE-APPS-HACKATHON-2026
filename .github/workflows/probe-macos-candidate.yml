@@ -51,7 +51,7 @@ jobs:
               build = os.environ['BUILD_RUN_ID']
               assert build.isascii() and build.isdecimal(), 'Build run must be numeric'
               run('os', ['sw_vers'])
-              assert run('download', ['gh', 'run', 'download', build, '--repo', 'roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026', '--name', 'red-veil-downloads', '--dir', root / 'download'], 240)
+              assert run('download', ['gh', 'run', 'download', build, '--repo', 'roshanoss/NASA-SPACE-APPS-HACKATHON-2026', '--name', 'red-veil-downloads', '--dir', root / 'download'], 240)
               manifest = json.loads((root / 'download/release-manifest.json').read_text())
               item = next(a for a in manifest['assets'] if a['name'].endswith('-macOS-universal.zip'))
               assert pathlib.PurePosixPath(item['name']).name == item['name']
