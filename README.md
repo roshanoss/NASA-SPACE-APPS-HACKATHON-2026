@@ -8,13 +8,13 @@
 
 A short Mars learning game for ages 7–12, built with Godot. From mission control, choose Ren's solar-panel cleaning pace and watch how dust, sunlight and stored energy connect. Three main readings keep play clear; an optional eight-concept Science library and an explanation of your own result make the ideas available when you need them.
 
-[![Validation](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/actions/workflows/validate.yml/badge.svg)](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/actions/workflows/validate.yml)
+[![Validation](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/actions/workflows/validate.yml/badge.svg)](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/actions/workflows/validate.yml)
 
-**Published [0.10.0-alpha.1](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/tag/v0.10.0-alpha.1) — November 15, 2026, 13:53:05 UTC.** Built from `26f19540baf330b00b0ac4a1b470d0e1439f7382`. This release simplifies the interface and corrects the installation handoff while preserving the 90-second mission and its equations. [Release notes](docs/releases/0.10.0-alpha.1.md). [Public-file verification](docs/evidence/release-0.10.0-alpha.1.json) matched all ten downloads to the accepted build; all four ZIPs contain the current instructions and exact three reviewed PDFs.
+**Published [0.10.0-alpha.1](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/tag/v0.10.0-alpha.1) — November 15, 2026, 13:53:05 UTC.** Built from `26f19540baf330b00b0ac4a1b470d0e1439f7382`. This release simplifies the interface and corrects the installation handoff while preserving the 90-second mission and its equations. [Release notes](docs/releases/0.10.0-alpha.1.md). [Public-file verification](docs/evidence/release-0.10.0-alpha.1.json) matched all ten downloads to the accepted build; all four ZIPs contain the current instructions and exact three reviewed PDFs.
 
 [0.10 gameplay screenshots](docs/media/journey-0.10/README.md) · [Science relationships](docs/media/journey-0.10/science-desktop.png) · [Submission draft](docs/SUBMISSION-DRAFT.md). These are native Linux source captures with recorded fixtures and source provenance, not physical-device or published-installer acceptance.
 
-**Earlier C1 screen feedback:** [Open the screen-review gallery](https://roshaninfordham.github.io/NASA-SPACE-APPS-HACKATHON-2026/review/) to draw boxes, arrows and pins, attach notes, and share an annotated screen or submit a GitHub issue. [Review guide](docs/SCREEN-REVIEW.md). This is a review gallery, not the playable browser edition.
+**Earlier C1 screen feedback:** [Open the screen-review gallery](https://roshanoss.github.io/NASA-SPACE-APPS-HACKATHON-2026/review/) to draw boxes, arrows and pins, attach notes, and share an annotated screen or submit a GitHub issue. [Review guide](docs/SCREEN-REVIEW.md). This is a review gallery, not the playable browser edition.
 
 ## Cloudflare + Gemini companion demo
 
@@ -36,7 +36,7 @@ An optional [NASA context cache for Cloudflare Workers](services/nasa-context-wo
 
 ## Earlier 0.11 C1 candidate — historical evidence
 
-Source `20e361a2099f7bc67aacb0e7eedb65c7eab9d0a0` restored the eight-bubble Science window, Focused window, scripted command replies and schema 2 view preference. Its [170-state capture record](docs/media/journey-0.11/README.md), [39 native Linux navigation assertions](docs/evidence/journey-native-0.11.json), exported Mac startup and historical content-update gates belong to that source. Its [41-screen public review gallery](https://roshaninfordham.github.io/NASA-SPACE-APPS-HACKATHON-2026/review/0.11.0-alpha.1/) passed 22 browser tests; those screens show the earlier candidate, not the new visual/journal work.
+Source `20e361a2099f7bc67aacb0e7eedb65c7eab9d0a0` restored the eight-bubble Science window, Focused window, scripted command replies and schema 2 view preference. Its [170-state capture record](docs/media/journey-0.11/README.md), [39 native Linux navigation assertions](docs/evidence/journey-native-0.11.json), exported Mac startup and historical content-update gates belong to that source. Its [41-screen public review gallery](https://roshanoss.github.io/NASA-SPACE-APPS-HACKATHON-2026/review/0.11.0-alpha.1/) passed 22 browser tests; those screens show the earlier candidate, not the new visual/journal work.
 
 The original C1 Windows package report recorded three passed startup probes followed by a cleanup error and an unreliable overall success flag. [Detailed historical gate status](docs/VALIDATION.md). Neither that candidate nor the newer source is a published 0.11 release. Visual approval remains separate from automated checks.
 
@@ -69,14 +69,14 @@ The [0.10 capture record](docs/media/journey-0.10/capture-provenance.json) docum
 
 ## Download and open this version
 
-**Latest published download: 0.10.0-alpha.1.** New visual/learning source is unreleased and under validation; earlier C1 acceptance does not cover it. [Official version page](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/tag/v0.10.0-alpha.1) lists publication status and available files. Download the matching platform ZIP below, then extract the whole archive.
+**Latest published download: 0.10.0-alpha.1.** New visual/learning source is unreleased and under validation; earlier C1 acceptance does not cover it. [Official version page](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/tag/v0.10.0-alpha.1) lists publication status and available files. Download the matching platform ZIP below, then extract the whole archive.
 
 | Platform                  | 0.10.0 archive                                                                                                                                                                          | Open after extracting the whole ZIP                  |
 | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
-| Mac Apple Silicon / Intel | [macOS universal ZIP](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.10.0-alpha.1/KOMAKU-Dust-and-Radiation-0.10.0-alpha.1-macOS-universal.zip) | `KŌMAKU- Dust and Radiation.app`                     |
-| Windows x64               | [Windows ZIP](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.10.0-alpha.1/KOMAKU-Dust-and-Radiation-0.10.0-alpha.1-Windows-x64.zip)             | `KOMAKU-Dust-and-Radiation.exe`                      |
-| Linux x64                 | [Linux ZIP](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.10.0-alpha.1/KOMAKU-Dust-and-Radiation-0.10.0-alpha.1-Linux-x64.zip)                 | `KOMAKU-Dust-and-Radiation.x86_64`                   |
-| WebGL2 browser            | [Web export ZIP](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.10.0-alpha.1/KOMAKU-Dust-and-Radiation-0.10.0-alpha.1-Web.zip)                  | Serve over HTTP(S); do not double-click `index.html` |
+| Mac Apple Silicon / Intel | [macOS universal ZIP](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.10.0-alpha.1/KOMAKU-Dust-and-Radiation-0.10.0-alpha.1-macOS-universal.zip) | `KŌMAKU- Dust and Radiation.app`                     |
+| Windows x64               | [Windows ZIP](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.10.0-alpha.1/KOMAKU-Dust-and-Radiation-0.10.0-alpha.1-Windows-x64.zip)             | `KOMAKU-Dust-and-Radiation.exe`                      |
+| Linux x64                 | [Linux ZIP](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.10.0-alpha.1/KOMAKU-Dust-and-Radiation-0.10.0-alpha.1-Linux-x64.zip)                 | `KOMAKU-Dust-and-Radiation.x86_64`                   |
+| WebGL2 browser            | [Web export ZIP](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.10.0-alpha.1/KOMAKU-Dust-and-Radiation-0.10.0-alpha.1-Web.zip)                  | Serve over HTTP(S); do not double-click `index.html` |
 
 Read `START-HERE.txt` and the [current installation guide](docs/DOWNLOADS.md). Native players need no editor or developer tools. Mac is ad-hoc signed without Developer ID/notarization; Windows is unsigned. The Mac archive includes **Install KŌMAKU.command**, a consent-based helper for a trusted download. Hosted tests do not establish every security-policy path or physical M5 performance.
 
