@@ -1,18 +1,18 @@
 # Download and play <!-- brand:display_name -->KŌMAKU: Dust & Radiation<!-- /brand -->
 
-**This package: 0.11.0-alpha.1.** These instructions name the files in this version. Official downloads and publication status are listed on the [0.11.0 release page](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/tag/v0.11.0-alpha.1). GitHub **Release assets**, rather than the Packages tab or source-code ZIP, contain the runnable game.
+**This package: 0.11.0-alpha.1.** These instructions name the files in this version. Official downloads and publication status are listed on the [0.11.0 release page](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/tag/v0.11.0-alpha.1). GitHub **Release assets**, rather than the Packages tab or source-code ZIP, contain the runnable game.
 
-This version restores the outpost window and eight live science bubbles while retaining the clearer fonts, controls and 90-second format of [0.10.0-alpha.1](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/tag/v0.10.0-alpha.1). The underlying science equations remain unchanged. That earlier release is preserved rather than overwritten. Use the files and filenames for this package below.
+This version restores the outpost window and eight live science bubbles while retaining the clearer fonts, controls and 90-second format of [0.10.0-alpha.1](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/tag/v0.10.0-alpha.1). The underlying science equations remain unchanged. That earlier release is preserved rather than overwritten. Use the files and filenames for this package below.
 
 ## Choose the download for this version
 
 | Platform or document      | Official 0.11.0 file                                                                                                                                                                                                             |
 | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Mac Apple Silicon / Intel | [KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-macOS-universal.zip](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.11.0-alpha.1/KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-macOS-universal.zip) |
-| Windows x64               | [KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Windows-x64.zip](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.11.0-alpha.1/KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Windows-x64.zip)         |
-| Linux x64                 | [KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Linux-x64.zip](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.11.0-alpha.1/KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Linux-x64.zip)             |
-| WebGL2 browser            | [KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Web.zip](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.11.0-alpha.1/KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Web.zip)                         |
-| Science guide             | [KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Science-Guide.pdf](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.11.0-alpha.1/KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Science-Guide.pdf)     |
+| Mac Apple Silicon / Intel | [KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-macOS-universal.zip](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.11.0-alpha.1/KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-macOS-universal.zip) |
+| Windows x64               | [KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Windows-x64.zip](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.11.0-alpha.1/KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Windows-x64.zip)         |
+| Linux x64                 | [KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Linux-x64.zip](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.11.0-alpha.1/KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Linux-x64.zip)             |
+| WebGL2 browser            | [KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Web.zip](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.11.0-alpha.1/KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Web.zip)                         |
+| Science guide             | [KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Science-Guide.pdf](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/download/v0.11.0-alpha.1/KOMAKU-Dust-and-Radiation-0.11.0-alpha.1-Science-Guide.pdf)     |
 
 Extract the **whole archive** into a normal folder before starting. Read its `START-HERE.txt`; native players do not need Godot, a code editor or a developer account. The archives include the science guide, technical equation sheet and word-only equation sheet. Keep bundled data files with the application.
 
@@ -59,7 +59,7 @@ Release acceptance uses activation/recovery checks on seven original Mac/Windows
 
 ## Browser and mobile
 
-The Web archive requires HTTP(S) hosting and WebGL2; do not double-click `index.html` using a file URL. For a local test, serve the extracted folder with `python3 -m http.server 5190 --directory <extracted-folder>`, then visit that server in a browser. Public hosting of the current playable game remains deferred. The separate [screen-review gallery](https://roshaninfordham.github.io/NASA-SPACE-APPS-HACKATHON-2026/review/) contains screenshots and annotations, not a playable browser build. No production native Android or iOS installer is published.
+The Web archive requires HTTP(S) hosting and WebGL2; do not double-click `index.html` using a file URL. For a local test, serve the extracted folder with `python3 -m http.server 5190 --directory <extracted-folder>`, then visit that server in a browser. Public hosting of the current playable game remains deferred. The separate [screen-review gallery](https://roshanoss.github.io/NASA-SPACE-APPS-HACKATHON-2026/review/) contains screenshots and annotations, not a playable browser build. No production native Android or iOS installer is published.
 
 ## Historical versions and optional earlier activities
 
