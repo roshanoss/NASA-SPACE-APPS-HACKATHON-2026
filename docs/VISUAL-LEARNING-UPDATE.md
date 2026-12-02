@@ -1,6 +1,6 @@
 # Current visual and learning update
 
-**Unreleased source; integrated source checks passed, including the final navigation-label recheck.** The available published game remains [0.10.0-alpha.1](https://github.com/roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026/releases/tag/v0.10.0-alpha.1). Earlier 0.11 C1 acceptance belongs to source `20e361a2099f7bc67aacb0e7eedb65c7eab9d0a0`; it does not establish acceptance of these newer changes.
+**Unreleased source; integrated source checks passed, including the final navigation-label recheck.** The available published game remains [0.10.0-alpha.1](https://github.com/roshanoss/NASA-SPACE-APPS-HACKATHON-2026/releases/tag/v0.10.0-alpha.1). Earlier 0.11 C1 acceptance belongs to source `20e361a2099f7bc67aacb0e7eedb65c7eab9d0a0`; it does not establish acceptance of these newer changes.
 
 ## The submission video is ready
 
@@ -12,7 +12,7 @@ The video is publicly committed at `2c6fdd1`. Its delivery does not publish a ne
 
 Ren has a more visible face and revised brush movement. The exterior adds layered Mars terrain, light and reflections; the panel gains beveled geometry with smoother continuous dust presentation. The window glass, frame and control rail share a more cohesive treatment. The story gains a gradient treatment and the result screen gains illustration.
 
-These are implementation changes. The team still needs to assess composition, character appeal, clarity and performance in the integrated game. The [earlier 41-screen C1 review gallery](https://roshaninfordham.github.io/NASA-SPACE-APPS-HACKATHON-2026/review/0.11.0-alpha.1/) remains useful historical evidence but does not show all this new work. No claim of photorealism, pixel-identical reference reproduction or final visual acceptance follows from the source changes.
+These are implementation changes. The team still needs to assess composition, character appeal, clarity and performance in the integrated game. The [earlier 41-screen C1 review gallery](https://roshanoss.github.io/NASA-SPACE-APPS-HACKATHON-2026/review/0.11.0-alpha.1/) remains useful historical evidence but does not show all this new work. No claim of photorealism, pixel-identical reference reproduction or final visual acceptance follows from the source changes.
 
 ## Coaching during a mission
 
