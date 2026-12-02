@@ -164,7 +164,7 @@ jobs:
           import build_game
 
           version = os.environ["RELEASE_VERSION"]
-          repository = "roshaninfordham/NASA-SPACE-APPS-HACKATHON-2026"
+          repository = "roshanoss/NASA-SPACE-APPS-HACKATHON-2026"
           if build_game.REPOSITORY != repository or os.environ["GITHUB_REPOSITORY"] != repository:
               raise SystemExit("Publication is restricted to the fixed Red Veil repository")
           result = subprocess.run(["gh", "release", "view", "v" + version, "--repo", repository, "--json", "apiUrl", "--jq", ".apiUrl"], cwd=root, capture_output=True, text=True)
